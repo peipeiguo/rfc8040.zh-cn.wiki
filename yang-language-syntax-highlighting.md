@@ -11,7 +11,7 @@
 > atom是github的开源编辑器，免费而且很强大。
 
 ### 2. 本地安装atom [language-yang](https://github.com/DzonyKalafut/language-yang)包。
-> 因为公司内网限制，没法在线安装atom的插件，因此采用本地安装。
+> 没法在线安装atom的插件，可采用本地安装。
 
 #### 2.1. 下载[language-yang](https://github.com/DzonyKalafut/language-yang)包的源代码；
 #### 2.2. 解压缩到用户的`.atom\packages`目录，例如我的目录是：`C:\Users\xxx\.atom\packages`
